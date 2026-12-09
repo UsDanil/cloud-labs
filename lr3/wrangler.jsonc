@@ -1,0 +1,16 @@
+{
+	"name": "lr1-schedule",
+	"main": "src/index.js",
+	"compatibility_date": "2026-09-01",
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "lr1-db",
+			"database_id": "7ac1547e-be2f-4dfe-be63-7a228259c56f"
+		}
+	],
+	// сторінка входу public/login.html віддається за адресою /login
+	"assets": { "directory": "./public" },
+	// apiKey вебзастосунку Firebase: не секрет
+	"vars": { "FIREBASE_API_KEY": "AIzaSyA9o7QYmfLvugKx9fd_A2n3JfcMJzOZvWU" }
+}
