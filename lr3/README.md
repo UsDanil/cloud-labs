@@ -2,6 +2,8 @@
 
 Варіант **В01 — «Шкільний розклад»**. API з ЛР2 (Hono, zod, SQLite) як контейнер на Render. Модель доступу: **власник + модератор**.
 
+Сервіс: https://lr3-schedule.onrender.com (перевірка стану: `/readyz`).
+
 Значення картки (порт, шлях перевірки стану, параметр Remote Config) — у `config.env`. Секрет `GCP_SA_KEY` — лише в `.dev.vars` і змінних середовища Render.
 
 Кожен запит до `/api/*` несе `Authorization: Bearer <ID token>` (Firebase Authentication). `owner_uid` береться лише з перевіреного токена. Модератор — uid зі змінної `MODERATOR_UIDS`.
